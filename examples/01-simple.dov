@@ -1,0 +1,20 @@
+// Example 1: Simple - Variables, Functions, Conditionals
+// Tests: gron, hah, ofan, waan, voz
+
+hah greet(name)
+    ofan "Lok, " + name + "!"
+
+hah isElderDragon(age)
+    waan age > 1000
+        ofan vahzah
+    voz
+        ofan nivzah
+
+gron dragonName = "Paarthurnax"
+gron greeting = greet(dragonName)
+gron isElder = isElderDragon(5000)
+
+waan isElder
+    gron status = "ancient"
+voz
+    gron status = "young"

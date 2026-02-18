@@ -1,0 +1,26 @@
+{
+  "name": "dovahscript",
+  "version": "1.0.0",
+  "description": "A Skyrim-inspired programming language that transpiles to JavaScript",
+  "main": "tinvaak.js",
+  "bin": {
+    "dovahscript": "./tinvaak.js",
+    "tinvaak": "./tinvaak.js"
+  },
+  "scripts": {
+    "test": "node tinvaak.js examples/00-hello-world.dov -o output/00-hello-world.js && node tinvaak.js examples/01-simple.dov -o output/01-simple.js && node tinvaak.js examples/02-medium.dov -o output/02-medium.js && node tinvaak.js examples/03-advanced.dov -o output/03-advanced.js"
+  },
+  "keywords": [
+    "transpiler",
+    "compiler",
+    "skyrim",
+    "dovahzul",
+    "fun",
+    "esoteric"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

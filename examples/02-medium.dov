@@ -1,0 +1,41 @@
+// Example 2: Medium - Loops, Arrays, More Logic
+// Tests: kenlok, zuvir, kenlik, arrays, array methods
+
+hah calculatePower(base, multiplier)
+    gron result = base * multiplier
+
+    waan result > 9000
+        ofan "Power level over 9000!"
+    voz
+        ofan result
+
+gron dragons = ["Alduin", "Paarthurnax", "Odahviing"]
+gron powers = [9000, 7500, 6000]
+
+// Count total power
+gron totalPower = 0
+gron index = 0
+
+kenlok waan index < powers.lingraan
+    totalPower = totalPower + powers[index]
+    index = index + 1
+
+// Generate power levels
+gron powerLevels = []
+zuvir i gon 0 oblaan 3
+    powerLevels.dah(i * 1000)
+
+// Process each dragon
+gron dragonStatus = []
+kenlik dragon voth dragons
+    gron status = dragon + " is ready"
+    dragonStatus.dah(status)
+
+// Transform dragon names to uppercase
+gron upperDragons = dragons.jahfur(d => d.toUpperCase())
+
+// Filter powerful dragons
+gron powerful = powers.bozeim(p => p > 7000)
+
+// Check if any dragon is super powerful
+gron hasSuperPower = powers.osos(p => p > 8000)

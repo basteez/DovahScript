@@ -1,0 +1,7 @@
+// Hello World in DovahScript
+// The simplest possible program
+
+hah main()
+    ofan "Drem yol lok, Dovahkiin!"
+
+main()

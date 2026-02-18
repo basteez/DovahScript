@@ -1,0 +1,76 @@
+// Example 3: Advanced - Classes, Async, Error Handling
+// Tests: vorul, gesaak, daar, zinul, mulhaan, drem, saraan, unt, horvutah, fusk
+
+vorul Dragon
+    hah Dragon(name, power)
+        daar.name = name
+        daar.power = power
+        daar.shouts = []
+
+    hah learnShout(shout)
+        daar.shouts.dah(shout)
+        ofan nid
+
+    hah getAllShouts()
+        ofan daar.shouts
+
+    hah getPowerLevel()
+        waan daar.power > 9000
+            ofan "Legendary"
+        voz waan daar.power > 5000
+            ofan "Ancient"
+        voz
+            ofan "Young"
+
+    mulhaan getSpecies()
+        ofan "Dovah"
+
+vorul FireDragon gesaak Dragon
+    hah FireDragon(name)
+        zinul.Dragon(name, 6000)
+        daar.element = "Fire"
+
+    hah breathFire()
+        ofan daar.name + " breathes fire!"
+
+// Async dragon data fetching
+drem hah fetchDragonData(id)
+    unt
+        gron response = saraan fetch("/api/dragons/" + id)
+        gron data = saraan response.json()
+        ofan data
+    horvutah error
+        fusk yun tozein("Failed to fetch dragon: " + error)
+
+// Error handling example
+hah validateDragonPower(power)
+    waan power < 0
+        fusk yun tozein("Power cannot be negative")
+
+    waan power > 10000
+        fusk yun tozein("Power exceeds maximum")
+
+    ofan vahzah
+
+// Using the classes
+gron alduin = yun Dragon("Alduin", 9000)
+alduin.learnShout("Yol Toor Shul")
+alduin.learnShout("Fus Ro Dah")
+
+gron odahviing = yun FireDragon("Odahviing")
+gron fireBreath = odahviing.breathFire()
+
+gron species = Dragon.getSpecies()
+gron powerLevel = alduin.getPowerLevel()
+
+// Array operations
+gron allDragons = [alduin, odahviing]
+gron dragonNames = allDragons.jahfur(d => d.name)
+gron powerfulDragons = allDragons.bozeim(d => d.power > 7000)
+gron totalPower = allDragons.lahvraan((sum, d) => sum + d.power, 0)
+
+// Error handling
+unt
+    validateDragonPower(15000)
+horvutah e
+    gron errorMessage = "Validation failed: " + e
